@@ -17,8 +17,8 @@ const figtree = Figtree({
 });
 
 export const metadata: Metadata = {
-  title: "Trip Planner",
-  description: "Trip Planner",
+  title: "WhereWePark",
+  description: "WhereWePark",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

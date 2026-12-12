@@ -124,7 +124,7 @@ export default function Singup() {
                         {confirmPassword!=password && <p id="error">Password doesn't match</p>}
                         <div className={styles.SignUpCheckbox}>
                             <input type="checkbox" name="" id="" required />
-                            <p>I agree to WhereWeGo's <span>Terms of Service </span>and
+                            <p>I agree to WhereWePark's <span>Terms of Service </span>and
                                 <span> Privacy Policy.</span></p>
                         </div>
                         <button className={styles.createAccountButton}

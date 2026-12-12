@@ -1,7 +1,19 @@
 # WhereWePark
 WhereWePark is a parking rental platform that connects parking spot owners with drivers looking for convenient parking.
 
-![WhereWePark Screenshot](./public/screenshot.png)
+## Application Screenshots
+
+### Landing Page
+![WhereWePark Landing Page](./public/screenshot.png)
+
+### Driver
+| Favorite Spots | Driver Dashboard |
+|---|---|
+| ![Driver 1](./public/driver1.png) | ![Driver 2](./public/driver2.png) |
+
+### Owner
+![Owner Dashboard](./public/owner1.png)
+
 
 🔗 **Live demo:** https://where-we-park.vercel.app/
 
@@ -24,29 +36,34 @@ React · Next.js · TypeScript · Node.js · PostgreSQL
 
 ## Authentication & Security
 
-- JWT authentication with cookie-based token storage.
+- bcrypt password hashing and httpOnly session cookies
 
 ## Currently Working On
 
-- Reviews & Ratings 
 - Error Handling 
-- Dashboard & Statistics 
-- Editing Functionality 
-- Map Integration 
 
 ## Getting Started
 
 ```bash
-git clone https://github.com/your-username/wherewepark
-cd wherewepark
+git clone https://github.com/jocodes06/Where-We-Park
+cd Where-We-Park
 npm install
+```
+Create a `.env.local` file in the project root:
+
+```env
+DATABASE_URL=
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+GEOAPIFY_KEY=
+NEXT_PUBLIC_GEOAPIFY_KEY=
+```
+
+Then start the dev server:
+
+```bash
 npm run dev
 ```
 
-Create a `.env` file:
-
-```
-DATABASE_URL=
-JWT_SECRET=
-
-```
+Open http://localhost:3000 in your browser.

@@ -4,7 +4,7 @@ export default function Steps() {
   return (
     <section className={styles.homeStartTrip}>
       <h2>Three steps to parked.</h2>
-      <p>No setup. Name the trip, invite your group, and start adding stops.</p>
+      <p>No setup. Find a spot, book it and you are free to go.</p>
       <section>
         <div>
           <span>1</span>

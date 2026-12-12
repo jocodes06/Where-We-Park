@@ -65,6 +65,10 @@
     gap:1rem;
 }
 
+.logInHero > div > button{
+    width:90%
+}
+
 .logInHero input::placeholder{
     color:var(--gray-green);
 }
@@ -141,7 +145,25 @@
 .logInButton{
     margin-top: 1rem;
     background-color: var(--soft-green); 
-    color:var(--dark-green)
+    color:var(--dark-green);
+    transition: all 0.3s ease;
+}
+
+.logInButton:hover{
+    background-color:white;
+}
+
+.demoButton{
+    margin-top: 1rem;
+    background-color: #1a3d2f; 
+    color:var(--soft-green);
+    transition: all 0.3s ease;
+}
+
+.demoButton:hover{
+    background-color: var(--sunny-yellow);
+    color:var(--dark-green);
+    
 }
 
 
