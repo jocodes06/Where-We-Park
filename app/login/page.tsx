@@ -18,7 +18,7 @@ export default function Login() {
     const credentials = {
       OWNER: {
         email: "demo-owner@example.com",
-        password: "Demo123",
+        password: "Owner123",
       },
       DRIVER: {
         email: "demo-driver@example.com",
