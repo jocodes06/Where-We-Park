@@ -204,7 +204,11 @@
 
 
 
-@media (min-width: 769px) and (max-width: 1024px) {
+@media (min-width: 769px) and (max-width: 1424px) {
+    .statsDashboard > div {
+        width: 100%;
+    }
+    
     .bookingDiv {
         padding: 1.5rem;
         gap: 1rem;
